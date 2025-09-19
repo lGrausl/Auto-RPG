@@ -1,0 +1,75 @@
+[
+  { 
+    "id": 1,
+    "name": "Гоблин",
+    "health": 5,
+    "damage": 2,
+    "strength":1,
+    "agility":1,
+    "endurance": 1,
+    "skills": [0, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":1 
+  },
+  { 
+    "id": 2,
+    "name": "Скелет",
+    "health": 10,
+    "damage": 2,
+    "strength":2,
+    "agility":2,
+    "endurance": 1,
+    "skills": [20, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":2 
+  },
+  { 
+    "id": 3,
+    "name": "Слайм",
+    "health": 8,
+    "damage": 1,
+    "strength":3,
+    "agility":1,
+    "endurance": 2,
+    "skills": [21, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":5 
+  },
+  { 
+    "id": 4,
+    "name": "Призрак",
+    "health": 6,
+    "damage": 3,
+    "strength":1,
+    "agility":3,
+    "endurance": 1,
+    "skills": [1, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":1 
+  },
+  { 
+    "id": 5,
+    "name": "Голем",
+    "health": 10,
+    "damage": 1,
+    "strength":3,
+    "agility":1,
+    "endurance": 3,
+    "skills": [7, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":4 
+  },
+  { 
+    "id": 6,
+    "name": "Дракон",
+    "health": 20,
+    "damage": 4,
+    "strength":3,
+    "agility":3,
+    "endurance": 3,
+    "skills": [22, 0, 0],
+    "pumping_branch": [0,0,0],
+    "drop_weapons_id":6 
+  }
+
+]

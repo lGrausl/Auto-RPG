@@ -1,0 +1,9 @@
+[
+      { "id": 1, "name": "Меч", "damage": 3, "type_damage": 1 },
+      { "id": 2, "name": "Дубинка", "damage": 3, "type_damage": 2 },
+      { "id": 3, "name": "Кинжал", "damage": 2, "type_damage": 3 },
+      { "id": 4, "name": "Топор", "damage": 4, "type_damage": 1 },
+      { "id": 5, "name": "Копьё", "damage": 3, "type_damage": 3 },
+      { "id": 6, "name": "Легендарный Меч", "damage": 10, "type_damage": 1 }
+]
+

@@ -1,0 +1,26 @@
+[
+  { 
+    "id": 1,
+    "name": "Разбойник",
+    "health_on_lvl": 4,
+    "start_weapons_id": 3,
+    "skills": [1, 0, 0],
+    "pumping_branch": [1,0,0]
+  },
+  { 
+    "id": 2,
+    "name": "Воин",
+    "health_on_lvl": 5,
+    "start_weapons_id": 1,
+    "skills": [4, 0, 0],
+    "pumping_branch": [0,1,0]
+  },
+  { 
+    "id": 3,
+    "name": "Варвар",
+    "health_on_lvl": 6,
+    "start_weapons_id": 2,
+    "skills": [7, 0, 0],
+    "pumping_branch": [0,0,1]
+  }
+]
